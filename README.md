@@ -1,4 +1,4 @@
-# Tilt Out Run
+# Tilt Out Run - Valassina edition
 
 A pseudo-3D arcade road racer for the **Waveshare ESP32-S3-LCD-1.28** (round 240×240 GC9A01 IPS display + QMI8658 6-axis IMU).
 
