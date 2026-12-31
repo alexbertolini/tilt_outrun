@@ -1,0 +1,7 @@
+# Treat all .h headers as C++ instead of C
+*.h linguist-language=C++
+
+# Optional: exclude generated pixel-art/font tables from language stats and collapse them in diffs
+outrun_sprites.h linguist-generated=true
+outrun_mountains.h linguist-generated=true
+outrun_font.h linguist-generated=true
