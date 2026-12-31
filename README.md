@@ -2,7 +2,7 @@
 
 A pseudo-3D arcade road racer for the **Waveshare ESP32-S3-LCD-1.28** (round 240×240 GC9A01 IPS display + QMI8658 6-axis IMU).
 
-Hold the board like a steering wheel and drive a moss-green **1980s Fiat Panda 4x4 Sisley** (complete with black roof rack) down an endless coastal highway—dodging traffic, smoking the tyres through fast bends, and racing the clock from checkpoint to checkpoint.
+Hold the board like a steering wheel and drive a moss-green **1980s Fiat Panda 4x4 Sisley** (complete with black roof rack) down an endless rendition of the Valassina highway—dodging traffic, smoking the tyres through fast bends, and racing the clock from checkpoint to checkpoint.
 
 ## Features
 
